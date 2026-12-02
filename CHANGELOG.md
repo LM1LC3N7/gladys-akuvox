@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-02
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -27,5 +29,6 @@ the notes of the version's GitHub Release.
 - Refused credentials kept in `/data` (a salted 8-bit fingerprint) so a device
   is not asked again in a loop; lifted by new credentials or the test button.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-akuvox/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-akuvox/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/LM1LC3N7/gladys-akuvox/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-akuvox/releases/tag/v0.1.1

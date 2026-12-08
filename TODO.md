@@ -2,6 +2,7 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: forbidden; https://www.akuvox.com/generalTermsAndConditions bars use of trade name, slogan and logo and grants no trademark authorization; trademark notice kept
 - 2026-11-05 — Version 0.1.0 set by hand (package.json, lock, manifest, docker_image); the Release workflow
   owns it from now on. SDK `^0.16.0` (latest published on 2026-11-05).
 - Reference: pylocal-akuvox 1.7.0 (Apache-2.0, commit 7b5e095) and homeassistant-local-akuvox 1.0.5

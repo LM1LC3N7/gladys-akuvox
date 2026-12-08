@@ -29,4 +29,4 @@ Architecture, rules and decisions: [CLAUDE.md](CLAUDE.md) and [TODO.md](TODO.md)
 
 Apache-2.0, see [LICENSE](LICENSE).
 
-Akuvox and its logo are trademarks of AKUVOX (XIAMEN) NETWORKS CO., LTD.. This integration is unofficial and is not affiliated with, endorsed or sponsored by AKUVOX (XIAMEN) NETWORKS CO., LTD..
+Akuvox and its logo are trademarks of AKUVOX (XIAMEN) NETWORKS CO., LTD. This integration is unofficial and is not affiliated with, endorsed or sponsored by AKUVOX (XIAMEN) NETWORKS CO., LTD.

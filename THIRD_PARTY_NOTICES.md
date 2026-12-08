@@ -49,4 +49,4 @@ repository. Changes: rewritten in JavaScript for Node.js; one request at a
 time per device, every answer bounded in size and time; Digest authentication
 written against RFC 7616; relay openings in automatic-close mode only.
 
-Akuvox and its logo are trademarks of AKUVOX (XIAMEN) NETWORKS CO., LTD.. This integration is unofficial and is not affiliated with, endorsed or sponsored by AKUVOX (XIAMEN) NETWORKS CO., LTD..
+Akuvox and its logo are trademarks of AKUVOX (XIAMEN) NETWORKS CO., LTD. This integration is unofficial and is not affiliated with, endorsed or sponsored by AKUVOX (XIAMEN) NETWORKS CO., LTD.

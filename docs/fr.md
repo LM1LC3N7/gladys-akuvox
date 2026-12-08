@@ -107,4 +107,4 @@ statut le dit, et les relais continuent d'être lus.
 
 Forum Gladys (sujet de l'intégration) ou issues GitHub du dépôt `LM1LC3N7/gladys-akuvox`.
 
-Akuvox et son logo sont des marques de AKUVOX (XIAMEN) NETWORKS CO., LTD.. Cette intégration est non officielle, sans lien avec AKUVOX (XIAMEN) NETWORKS CO., LTD. ni approuvée par AKUVOX (XIAMEN) NETWORKS CO., LTD..
+Akuvox et son logo sont des marques de AKUVOX (XIAMEN) NETWORKS CO., LTD. Cette intégration est non officielle, sans lien avec AKUVOX (XIAMEN) NETWORKS CO., LTD. ni approuvée par AKUVOX (XIAMEN) NETWORKS CO., LTD.

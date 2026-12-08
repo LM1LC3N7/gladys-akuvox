@@ -102,4 +102,4 @@ hour. A 401 or 403 on a log or on the configuration only does not count either: 
 
 Gladys forum (topic of the integration) or the GitHub issues of `LM1LC3N7/gladys-akuvox`.
 
-Akuvox and its logo are trademarks of AKUVOX (XIAMEN) NETWORKS CO., LTD.. This integration is unofficial and is not affiliated with, endorsed or sponsored by AKUVOX (XIAMEN) NETWORKS CO., LTD..
+Akuvox and its logo are trademarks of AKUVOX (XIAMEN) NETWORKS CO., LTD. This integration is unofficial and is not affiliated with, endorsed or sponsored by AKUVOX (XIAMEN) NETWORKS CO., LTD.
